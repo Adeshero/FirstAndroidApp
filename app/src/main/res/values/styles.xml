@@ -33,4 +33,12 @@
 
     </style>
 
+    <style name="SettingsSectionHeader">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:paddingTop">@dimen/spacing_medium</item>
+        <item name="android:textColor">@color/colorPrimary</item>
+        <item name="android:paddingBottom">@dimen/spacing_small</item>
+    </style>
+
 </resources>

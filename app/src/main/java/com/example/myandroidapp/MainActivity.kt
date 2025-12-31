@@ -1,5 +1,6 @@
 package com.example.myandroidapp
 
+import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
 import android.widget.EditText
@@ -30,5 +31,14 @@ class MainActivity : AppCompatActivity() {
                 Toast.LENGTH_SHORT
             ).show()
         }
+
+        val btnSettings = findViewById<Button>(R.id.btnOpenSettings)
+
+        btnSettings.setOnClickListener {
+            val intent = Intent(this, settingActivity::class.java)
+            startActivity(intent)
+        }
+
+
     }
 }
