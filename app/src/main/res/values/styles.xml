@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Title Text Style-->
+    <style name="AppTitleText">
+        <item name="android:textSize">@dimen/title_text_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/colorTextPrimary</item>
+
+    </style>
+
+    <!-- Input Field Style -->
+    <style name="AppInputField">
+        <item name="android:textSize">@dimen/body_text_size</item>
+        <item name="android:padding">@dimen/spacing_small</item>
+        <item name="android:background">#EEEEEE</item>
+        <item name="android:textColor">@color/colorTextPrimary</item>
+
+    </style>
+
+    <!-- Button Style -->
+    <style name="AppButton">
+        <item name="android:height">@dimen/button_height</item>
+        <item name="android:background">@color/colorButtonBg</item>
+        <item name="android:textColor">@color/colorButtonText</item>
+        <item name ="android:textAllCaps">false</item>
+
+    </style>
+
+    <!-- Forgot Password Text Style -->
+    <style name="ForgotLinkText">
+        <item name="android:textColor">@color/colorPrimary</item>
+        <item name="android:textSize">@dimen/body_text_size</item>
+
+    </style>
+
+</resources>
