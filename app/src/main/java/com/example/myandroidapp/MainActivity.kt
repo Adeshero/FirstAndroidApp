@@ -25,11 +25,17 @@ class MainActivity : AppCompatActivity() {
         val password=findViewById<EditText>(R.id.etPassword)
         val btnLogin=findViewById<Button>(R.id.btnLogin)
         btnLogin.setOnClickListener {
-            Toast.makeText(
-                this,
-                "Email: ${email.text}, Password: ${password.text}",
-                Toast.LENGTH_SHORT
-            ).show()
+
+            val emailText = email.text.toString().trim()
+            if (emailText.isEmpty()){
+                Toast.makeText(this, "Enter your email ", Toast.LENGTH_SHORT).show()
+
+            }else{
+                Intent(this, HomeActivity::class.java).apply {
+                    putExtra("email_key",emailText)
+                    startActivity(this)
+                }
+            }
         }
 
         val btnSettings = findViewById<Button>(R.id.btnOpenSettings)
