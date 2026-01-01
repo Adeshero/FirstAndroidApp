@@ -11,6 +11,15 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.MyAndroidApp">
+        <activity android:name=".ProfileActivity" android:exported="true">
+            <intent-filter>
+                <!-- Custom Action -->
+                <action android:name="com.MyAndroidApp.OPEN_PROFILE"/>
+
+                <!-- Required Category for implicit intents -->
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
         <activity
             android:name=".HomeActivity"
             android:exported="false" />
